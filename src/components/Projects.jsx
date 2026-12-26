@@ -8,7 +8,7 @@ function Projects(){
                 Projects
             </h2>
             {projects.map((project)=>
-                <article key={project.name}>
+                <article className="card" key={project.name}>
                     <h3>
                         {project.name}
                     </h3>

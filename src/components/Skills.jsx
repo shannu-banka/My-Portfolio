@@ -1,5 +1,5 @@
 function Skills(){
-    const skills=['Python','GenAI','DSA','HTML','CSS','PHP','MySQL'];
+    const skills=['Python','DSA','HTML','CSS','PHP','MySQL','GenAI'];
     return(
         <section>
             <h2>

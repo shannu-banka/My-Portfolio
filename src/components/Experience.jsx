@@ -11,7 +11,7 @@ function Experience(){
                 Backend Developer Intern, Mobile Storage
             </h3>
             <p>
-                Completed 45-day duration of internship with my team
+                Completed 45-day team internship
             </p>
             <ul>
             {points.map((point)=>(
