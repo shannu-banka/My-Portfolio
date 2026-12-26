@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background: #ffffff;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+section {
+  margin-bottom: 48px;
+}
+
+a {
+  margin-right: 16px;
+  color: #047857;
+}
+a:hover {
+  text-decoration: none;
+}
+ul.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+ul.skills li {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 4px 12px;
+}
